@@ -10,6 +10,16 @@ export const sidebar: DefaultTheme.Config['sidebar'] = {
                 link: '/docs/'
             },
             {
+                text: '工作室章程（讨论稿）',
+                link: '/docs/charter.md',
+                items: [
+                    {
+                        text: '执行表单与待确认事项',
+                        link: '/docs/charter-forms.md',
+                    },
+                ],
+            },
+            {
                 text: '群聊',
                 link: '/docs/group.md',
             },
