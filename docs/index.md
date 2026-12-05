@@ -13,7 +13,7 @@ description: 云术工作室Cloudery Studio文档站首页，提供游戏服务�
 
 ## 工作室协作规则
 
-- [工作室章程（v0.3 讨论稿，尚未生效）](/docs/charter.md)
+- [工作室章程（v0.4 讨论稿，尚未生效）](/docs/charter.md)
 - [章程执行表单与待确认事项](/docs/charter-forms.md)
 
 以上文件用于讨论人员准入、资源申请、项目协作与收益安排，待确认条款不代表已经通过。
